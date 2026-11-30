@@ -1,0 +1,10 @@
+name: hola
+on: [push]
+permissions:
+  contents: read
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Hola desde el runner" && ls -la
