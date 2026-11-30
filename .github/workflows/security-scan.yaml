@@ -13,6 +13,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: bridgecrewio/checkov-action@v12
+        if: always()
         with:
           directory: .
           framework: terraform
