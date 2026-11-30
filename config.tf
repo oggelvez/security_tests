@@ -1,3 +1,3 @@
 locals {
-  client_secret = "Xk9pQ2vL8mN4rT7wY1zB5cF3hJ6dG0sA"
+  client_secret = "Xk9pQ2vL8mN4rT7wY1zB5cF3hJ6dG0sBB"
 }
