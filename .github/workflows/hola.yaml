@@ -1,4 +1,4 @@
-name: holaa
+name: hola
 on: [push]
 permissions:
   contents: read
